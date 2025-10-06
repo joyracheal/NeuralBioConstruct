@@ -1,0 +1,6 @@
+{
+  "final_train_loss": 43.48384094238281,
+  "final_test_loss": 467.74346923828125,
+  "best_loss": 463.76470947265625,
+  "epochs_trained": 202
+}

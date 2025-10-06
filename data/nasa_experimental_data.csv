@@ -1,0 +1,11 @@
+organism_id,has_pacC_C2437A,has_pacC_mutation,has_mrpA,has_nif_cluster,has_rbcL,chitin_cell_wall,biomineralization_genes,calcium_binding_score,pH_tolerance,temp_tolerance_min,temp_tolerance_max,CO2_utilization,radiation_resistance,survival_rate,growth_rate_mm_day,CaCO3_production_mg,structure_strength_MPa,debris_integration,data_source
+MAD1445,1,1,0,0,0,1,0.92,0.85,13.0,-20,30,0.65,0.88,0.95,3.2,850,18,0.85,Menon_2019_SciReports
+ATCC13631,0,0,0,0,0,1,0.88,0.78,13.0,-20,30,0.6,0.82,0.88,2.6,720,16,0.75,Luo_2018_arXiv
+Anabaena_Treesei,0,0,1,1,1,0,0.95,0.88,9.5,-60,21,0.95,0.75,0.92,2.8,900,20,0.88,Jin_2025_arXiv
+Anabaena_Niger,0,0,1,1,1,1,0.9,0.82,9.5,-60,21,0.9,0.78,0.85,2.4,780,17,0.8,Jin_2025_arXiv
+MAD0305,0,1,0,0,0,1,0.45,0.42,6.5,5,25,0.3,0.45,0.1,0.0,50,2,0.1,Menon_2019_SciReports
+MAD0306,0,1,0,0,0,1,0.4,0.38,6.5,5,25,0.28,0.42,0.08,0.0,45,2,0.08,Menon_2019_SciReports
+ATCC38163,0,0,0,0,0,1,0.5,0.48,6.5,5,25,0.35,0.5,0.12,0.0,60,3,0.12,Luo_2018_arXiv
+BAG4,0,0,0,0,0,1,0.3,0.25,6.5,10,22,0.2,0.35,0.05,0.0,30,1,0.05,Luo_2018_arXiv
+PP16_P60,0,0,0,0,0,1,0.35,0.3,6.5,10,22,0.25,0.4,0.08,0.0,35,1,0.06,Luo_2018_arXiv
+CM14_RG38,0,0,0,0,0,1,0.25,0.22,6.5,10,22,0.18,0.3,0.03,0.0,25,1,0.04,Luo_2018_arXiv

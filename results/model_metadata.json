@@ -1,0 +1,33 @@
+{
+  "model_architecture": {
+    "type": "MarsHabitatOptimizer",
+    "input_dim": 20,
+    "hidden_dims": [
+      64,
+      128,
+      128,
+      64
+    ],
+    "attention_heads": 4,
+    "total_parameters": 52165
+  },
+  "training": {
+    "epochs": 100,
+    "best_epoch": 99,
+    "best_val_loss": -0.8444514274597168,
+    "test_loss": -0.12676483392715454
+  },
+  "performance": {
+    "test_survival_loss": 0.3389270603656769,
+    "test_growth_loss": 0.07018915563821793,
+    "test_caco3_loss": 0.0552511066198349,
+    "test_strength_loss": 0.11283981800079346,
+    "test_debris_loss": 0.37384533882141113
+  },
+  "nasa_data_sources": {
+    "experimental": "NIAC Grant 80NSSC23K0584 (Jin et al.)",
+    "genetic": "NASA GeneLab",
+    "environmental": "NASA MAVEN & MRO missions",
+    "validation": "NASA ISS Genetic Research"
+  }
+}
