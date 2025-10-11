@@ -1,0 +1,35 @@
+{
+  "input_features": [
+    "has_pacC_C2437A",
+    "has_pacC_mutation",
+    "has_mrpA",
+    "has_nif_cluster",
+    "has_rbcL",
+    "chitin_cell_wall",
+    "biomineralization_genes",
+    "calcium_binding_score",
+    "pH_tolerance",
+    "temp_tolerance_min",
+    "temp_tolerance_max",
+    "CO2_utilization",
+    "radiation_resistance",
+    "CO2_percent",
+    "N2_percent",
+    "Ar_percent",
+    "pressure_mbar",
+    "average_celsius",
+    "pH",
+    "SiO2_percent",
+    "FeO_percent",
+    "radiation_level"
+  ],
+  "targets": [
+    "survival_rate",
+    "growth_rate_mm_day",
+    "CaCO3_production_mg",
+    "structure_strength_MPa",
+    "debris_integration"
+  ],
+  "env_source": "NASA_MAVEN_MSL",
+  "records": 10
+}

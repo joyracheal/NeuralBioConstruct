@@ -1,31 +1,88 @@
 {
-  "atmospheric": {
-    "CO2_percent": 95.0,
-    "N2_percent": 2.8,
-    "Ar_percent": 1.9,
-    "pressure_mbar": 7.5,
-    "source": "NASA_MAVEN_MRO"
+  "environment_profile": {
+    "id": "mars_standard_MGS1",
+    "version": "2.0",
+    "verified_source": "NASA_MGS1_Spec_2019",
+    "last_updated": "2025-10-07",
+    "description": "Aggregated Mars environmental and habitat simulation dataset integrating MGS-1 regolith, atmospheric, radiation, and thermal data from NASA MAVEN, RAD, and MSL missions."
   },
-  "temperature": {
-    "min_celsius": -140,
-    "max_celsius": 21,
-    "average_celsius": -60,
-    "source": "NASA_Mars_Climate_Database"
+
+  "external_environment": {
+    "atmospheric": {
+      "CO2_percent": 95.3,
+      "N2_percent": 2.7,
+      "Ar_percent": 1.6,
+      "O2_percent": 0.13,
+      "CO_percent": 0.08,
+      "pressure_mbar": 6.4,
+      "avg_density_kg_m3": 0.020,
+      "source": "NASA_MAVEN_MSL"
+    },
+    "temperature": {
+      "min_celsius": -125,
+      "max_celsius": 20,
+      "avg_celsius": -60,
+      "diurnal_variation_celsius": 40,
+      "source": "NASA_ClimateDB_v5"
+    },
+    "soil": {
+      "simulant": "MGS-1",
+      "composition": {
+        "SiO2": 43.5,
+        "Fe2O3": 16.7,
+        "Al2O3": 7.6,
+        "CaO": 5.9,
+        "MgO": 7.5,
+        "Na2O": 3.1,
+        "K2O": 0.6,
+        "TiO2": 1.0,
+        "SO3": 5.4,
+        "P2O5": 0.9
+      },
+      "pH": 8.5,
+      "perchlorate_present": true,
+      "moisture_content_percent": 1.5,
+      "grain_size_microns": 50,
+      "density_kg_m3": 3200,
+      "source": "NASA_JSC_MGS1_Report"
+    },
+    "radiation": {
+      "avg_dose_mGy_day": 0.64,
+      "GCR_flux_state": "stable_low",
+      "SPE_intensity": "periodic_high",
+      "recommended_shield_thickness_m": 0.75,
+      "source": "NASA_RAD_MSL"
+    },
+    "dust": {
+      "particle_size_microns": 2.5,
+      "electrostatic_charge_tendency": "high",
+      "abrasion_level": "severe",
+      "toxicity_risk": "moderate",
+      "source": "NASA_Pathfinder_Dust_Study"
+    }
   },
-  "soil_chemistry": {
-    "SiO2_percent": 46.7,
-    "Al2O3_percent": 8.7,
-    "FeO_percent": 15.1,
-    "CaO_percent": 6.9,
-    "MgO_percent": 7.96,
-    "pH": 9.5,
-    "perchlorate_present": true,
-    "source": "NASA_MRO_Pathfinder"
+
+  "habitat_conditions": {
+    "internal_pressure_kPa": 101.3,
+    "oxygen_percent": 21.0,
+    "nitrogen_percent": 78.0,
+    "humidity_percent": 45.0,
+    "temperature_celsius": 22.0,
+    "radiation_shielding_efficiency": 0.90,
+    "recycled_air_efficiency": 0.85,
+    "energy_source": "solar + microbial fuel cell hybrid",
+    "CO2_reduction_unit": "Sabatier + Biofilm",
+    "source": "NASA_ECLSS_Ref_2025"
   },
-  "radiation": {
-    "level": "high",
-    "GCR": "present",
-    "SPE": "periodic",
-    "source": "NASA_RAD_MSL"
+
+  "simulation_parameters": {
+    "gravity_m_s2": 3.71,
+    "solar_flux_W_m2": 586,
+    "solar_day_hours": 24.65,
+    "target_energy_yield_kWh_day": 120,
+    "resource_cycle_efficiency": 0.78,
+    "target_growth_media": "bio-regolith composite",
+    "simulation_scale": "1:100",
+    "notes": "Optimized parameters for AI-driven gene-environment co-evolution tests."
   }
 }

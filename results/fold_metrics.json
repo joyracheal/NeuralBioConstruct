@@ -1,0 +1,37 @@
+[
+  {
+    "survival_rate": 0.03735212994812924,
+    "growth_rate_mm_day": 0.21420169724842686,
+    "CaCO3_production_mg": 27.065143073329754,
+    "structure_strength_MPa": 0.5513750077547842,
+    "debris_integration": 0.0269548294118269
+  },
+  {
+    "survival_rate": 0.02079340162700246,
+    "growth_rate_mm_day": 0.09238154958492178,
+    "CaCO3_production_mg": 28.115688015013344,
+    "structure_strength_MPa": 0.6849912017768747,
+    "debris_integration": 0.0278232779446513
+  },
+  {
+    "survival_rate": 0.0326207716683368,
+    "growth_rate_mm_day": 0.20122832446022482,
+    "CaCO3_production_mg": 26.8572836908589,
+    "structure_strength_MPa": 0.5207962011955736,
+    "debris_integration": 0.02287828670224161
+  },
+  {
+    "survival_rate": 0.0284202704588862,
+    "growth_rate_mm_day": 0.09813405765836392,
+    "CaCO3_production_mg": 30.22048488556458,
+    "structure_strength_MPa": 0.4957325044798986,
+    "debris_integration": 0.019553145374217894
+  },
+  {
+    "survival_rate": 0.042398729213494364,
+    "growth_rate_mm_day": 0.16932544489002843,
+    "CaCO3_production_mg": 33.737967887328274,
+    "structure_strength_MPa": 0.6433349425895664,
+    "debris_integration": 0.030376682875917795
+  }
+]

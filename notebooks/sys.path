@@ -1,0 +1,7 @@
+
+import sys
+from pathlib import Path
+
+# Adjust this to always point to your project root
+ROOT = Path(__file__).resolve().parents[1] if '__file__' in globals() else Path().resolve().parent
+sys.path.append(str(ROOT))

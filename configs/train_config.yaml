@@ -1,0 +1,42 @@
+{
+  "data": {
+    "processed_npz": "data/processed/processed_dataset.npz"
+  },
+  "training": {
+    "k_folds": 5,
+    "batch_size": 32,
+    "epochs": 200,
+    "patience": 20,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "augment_factor": 20
+  },
+  "model": {
+    "embed_dim": 48,
+    "n_heads": 4,
+    "ff_hidden": 128,
+    "dropout": 0.2
+  },
+  "saving": {
+    "models_dir": "models/saved_models",
+    "results_dir": "results"
+  },
+  "demo": {
+    "mc_samples": 40,
+    "edits": [
+      {
+        "biomineralization_genes": {
+          "mult": 1.25
+        }
+      },
+      {
+        "biomineralization_genes": {
+          "mult": 1.5
+        }
+      },
+      {
+        "has_pacC_mutation": "toggle"
+      }
+    ]
+  }
+}
