@@ -1,7 +1,7 @@
 {
-  "survival_rate": 0.02570604619493001,
-  "growth_rate_mm_day": 0.06565442327852004,
-  "CaCO3_production_mg": 20.9739717043619,
-  "structure_strength_MPa": 0.4866347277257152,
-  "debris_integration": 0.018731982836153897
+  "survival_rate": 0.04071099212587259,
+  "growth_rate_mm_day": 0.1444018159990837,
+  "CaCO3_production_mg": 26.71611943110513,
+  "structure_strength_MPa": 0.44851034471104334,
+  "debris_integration": 0.024029723273406876
 }

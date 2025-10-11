@@ -1,7 +1,8 @@
-
-import sys
+import sys, os
 from pathlib import Path
 
-# Adjust this to always point to your project root
-ROOT = Path(__file__).resolve().parents[1] if '__file__' in globals() else Path().resolve().parent
-sys.path.append(str(ROOT))
+PROJECT_ROOT = Path(__file__).resolve().parents[1] if '__file__' in globals() else Path(os.getcwd()).parents[0]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+print("Project root added to sys.path:", PROJECT_ROOT)
