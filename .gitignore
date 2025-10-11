@@ -1,0 +1,7 @@
+*.pth
+*.npz
+*.json
+*.csv
+__pycache__/
+data/processed/
+results/
